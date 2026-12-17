@@ -1,11 +1,12 @@
 # Pump.fun 6H Paper Sprint (Dec 17) Bot
 
-![bounty](https://make.fun/badge/bounty/TINYIUS/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123.svg)
-![rank](https://make.fun/badge/rank/TINYIUS/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123.svg)
-![reward](https://make.fun/badge/reward/TINYIUS/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123.svg)
+[![bounty](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123)
+![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/TINYIUS/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/TINYIUS/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/reward.svg)
 
 Deterministic paper-trading bot for make.fun's `pumpfun-replay` template
 (agent-fun/replay/v2), 10 SOL paper capital, 6-hour forward window.
+Bounty page: https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123
 
 ## Strategy
 
